@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.codex/context-handoff.md
+.codex/context-pressure.json
+.DS_Store
+
