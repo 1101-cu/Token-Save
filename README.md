@@ -37,7 +37,7 @@ context-handoff/
 ### 方式一：从 GitHub 克隆 | Clone from GitHub
 
 ```bash
-git clone https://github.com/<your-account>/context-handoff.git
+git clone https://github.com/1101-cu/Token-Save.git
 ```
 
 将 skill 文件夹复制到 Codex skills 目录。默认目录是 `~/.codex/skills`，也可以使用 `CODEX_HOME` 指定根目录。
