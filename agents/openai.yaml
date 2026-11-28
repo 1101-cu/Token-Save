@@ -1,0 +1,7 @@
+interface:
+  display_name: "Context Handoff"
+  short_description: "Compact growing conversations into resumable handoffs"
+  default_prompt: "Use $context-handoff to checkpoint a growing conversation into a compact handoff file and resume from it."
+policy:
+  allow_implicit_invocation: true
+
